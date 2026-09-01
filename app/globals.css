@@ -3,14 +3,18 @@
 @tailwind utilities;
 
 :root {
-  --color-bg: #110b08;
-  --color-surface: #1a120d;
-  --color-card: #221711;
-  --color-line: rgba(255, 255, 255, 0.08);
-  --color-accent: #f59e0b;
-  --color-accent-2: #fb7185;
-  --color-text: #f8f2ea;
-  --color-muted: rgba(248, 242, 234, 0.72);
+  --color-bg: #07142f;
+  --color-surface: #0b1d42;
+  --color-card: #102a43;
+  --color-line: rgba(255, 255, 255, 0.12);
+  --color-accent: #ff6b00;
+  --color-accent-2: #2455ff;
+  --color-aqua: #00d9c0;
+  --color-purple: #7c3aed;
+  --color-coral: #ff5a5f;
+  --color-teal: #00a896;
+  --color-text: #ffffff;
+  --color-muted: rgba(255, 255, 255, 0.72);
 }
 
 * {
@@ -25,9 +29,9 @@ body {
   margin: 0;
   color: var(--color-text);
   background:
-    radial-gradient(circle at top, rgba(245, 158, 11, 0.14), transparent 28%),
-    radial-gradient(circle at 80% 10%, rgba(251, 113, 133, 0.1), transparent 24%),
-    linear-gradient(180deg, #160e0a 0%, #110b08 42%, #0b0705 100%);
+    radial-gradient(circle at top left, rgba(255, 107, 0, 0.3), transparent 30%),
+    radial-gradient(circle at 80% 10%, rgba(36, 85, 255, 0.35), transparent 28%),
+    linear-gradient(180deg, #0b1d42 0%, #07142f 48%, #040b1d 100%);
   font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -59,9 +63,9 @@ a {
 }
 
 .glass {
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.06);
   backdrop-filter: blur(18px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .section {
@@ -73,7 +77,7 @@ a {
 }
 
 .card {
-  @apply rounded-3xl border border-white/10 bg-card shadow-[0_20px_70px_rgba(0,0,0,0.35)];
+  @apply rounded-3xl border border-line bg-card shadow-[0_20px_70px_rgba(0,0,0,0.35)];
 }
 
 .premium-button {
@@ -81,19 +85,19 @@ a {
 }
 
 .premium-button-primary {
-  @apply premium-button bg-gradient-to-r from-amber-400 via-orange-500 to-rose-500 text-neutral-950 shadow-glow hover:translate-y-[-1px] hover:brightness-105;
+  @apply premium-button bg-gradient-to-r from-[#ff6b00] via-[#ff7a00] to-[#2455ff] text-white shadow-glow hover:translate-y-[-1px] hover:brightness-105;
 }
 
 .premium-button-secondary {
-  @apply premium-button border border-white/10 bg-white/5 text-text hover:bg-white/10;
+  @apply premium-button border border-white/[0.15] bg-white/[0.08] text-text hover:bg-white/[0.15];
 }
 
 .pill {
-  @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-medium uppercase tracking-[0.18em] text-muted;
+  @apply inline-flex items-center gap-2 rounded-full border border-[#00a896]/20 bg-[#00d9c0]/[0.1] px-4 py-2 text-xs font-medium uppercase tracking-[0.18em] text-muted;
 }
 
 .input {
-  @apply w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-text placeholder:text-white/40 outline-none transition focus:border-amber-400/50 focus:bg-white/10;
+  @apply w-full rounded-2xl border border-white/[0.15] bg-white/[0.08] px-4 py-3 text-sm text-text placeholder:text-white/40 outline-none transition focus:border-[#00d9c0]/60 focus:bg-white/[0.12];
 }
 
 .label {

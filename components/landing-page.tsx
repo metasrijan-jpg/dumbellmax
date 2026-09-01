@@ -35,10 +35,10 @@ function SectionHeading({
   return (
     <div className="mx-auto max-w-3xl text-center">
       <div className="pill mx-auto mb-4 w-fit">{eyebrow}</div>
-      <h2 className="font-[family-name:var(--font-heading)] text-3xl font-bold tracking-tight text-white sm:text-4xl">
+      <h2 className="font-[family-name:var(--font-heading)] text-3xl font-bold tracking-tight text-text sm:text-4xl">
         {title}
       </h2>
-      <p className="mt-4 text-base leading-7 text-white/72 sm:text-lg">{description}</p>
+      <p className="mt-4 text-base leading-7 text-muted sm:text-lg">{description}</p>
     </div>
   );
 }
@@ -70,16 +70,16 @@ export default function LandingPage() {
 
   return (
     <main>
-      <header className="sticky top-0 z-50 border-b border-white/8 bg-[#130c09]/80 backdrop-blur-xl">
+      <header className="sticky top-0 z-50 border-b border-line bg-[#07142f]/85 backdrop-blur-xl">
         <div className="container-shell flex items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
           <Link href="/" className="flex items-center gap-3">
             <Image src="/logo.svg" alt="DumbellMax logo" width={200} height={54} className="h-12 w-auto" priority />
             <div>
               <div className="font-[family-name:var(--font-heading)] text-lg font-bold tracking-tight">{siteConfig.brandName}</div>
-              <div className="text-xs uppercase tracking-[0.18em] text-white/55">{siteConfig.deliveryPromise}</div>
+              <div className="text-xs uppercase tracking-[0.18em] text-muted">{siteConfig.deliveryPromise}</div>
             </div>
           </Link>
-          <a className="hidden items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-white/80 md:inline-flex" href={`tel:${siteConfig.contactPhone}`}>
+          <a className="hidden items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-sm text-text md:inline-flex" href={`tel:${siteConfig.contactPhone}`}>
             <Phone size={14} /> {siteConfig.contactPhone}
           </a>
         </div>
@@ -89,13 +89,13 @@ export default function LandingPage() {
         <div className="container-shell grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="relative">
             <div className="pill mb-5 w-fit">Cash on Delivery • Fast delivery • Premium strength gear</div>
-            <h1 className="max-w-3xl font-[family-name:var(--font-heading)] text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="max-w-3xl font-[family-name:var(--font-heading)] text-4xl font-bold tracking-tight text-text sm:text-5xl lg:text-6xl">
               {siteConfig.headline}
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-white/75">
+            <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
               DumbellMax is a practical and easy-to-use dumbbell for home workouts, strength routines, and everyday exercise. Train at your own pace with a simple tool that fits your life.
             </p>
-            <p className="mt-4 max-w-2xl text-base leading-7 text-white/60">{siteConfig.description}</p>
+            <p className="mt-4 max-w-2xl text-base leading-7 text-muted">{siteConfig.description}</p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <CTAButtons href={checkoutHref} />
@@ -104,19 +104,19 @@ export default function LandingPage() {
             <div className="mt-8 grid gap-3 sm:grid-cols-2">
               <div className="glass rounded-2xl p-4">
                 <div className="flex items-center gap-3">
-                  <ShieldCheck className="text-amber-400" size={20} />
+                  <ShieldCheck className="text-accent" size={20} />
                   <div>
-                    <div className="font-semibold text-white">Cash on Delivery</div>
-                    <div className="text-sm text-white/60">Pay only when your order arrives.</div>
+                    <div className="font-semibold text-text">Cash on Delivery</div>
+                    <div className="text-sm text-muted">Pay only when your order arrives.</div>
                   </div>
                 </div>
               </div>
               <div className="glass rounded-2xl p-4">
                 <div className="flex items-center gap-3">
-                  <Truck className="text-rose-300" size={20} />
+                  <Truck className="text-teal" size={20} />
                   <div>
-                    <div className="font-semibold text-white">24hr delivery in Kathmandu Valley</div>
-                    <div className="text-sm text-white/60">Outside valley delivery fee: Rs 100.</div>
+                    <div className="font-semibold text-text">24hr delivery in Kathmandu Valley</div>
+                    <div className="text-sm text-muted">Outside valley delivery fee: Rs 100.</div>
                   </div>
                 </div>
               </div>
@@ -124,8 +124,8 @@ export default function LandingPage() {
           </div>
 
           <div className="relative">
-            <div className="absolute -left-8 top-8 h-36 w-36 rounded-full bg-amber-400/20 blur-3xl" />
-            <div className="absolute bottom-10 right-6 h-36 w-36 rounded-full bg-rose-500/20 blur-3xl" />
+            <div className="absolute -left-8 top-8 h-36 w-36 rounded-full bg-accent/25 blur-3xl" />
+            <div className="absolute bottom-10 right-6 h-36 w-36 rounded-full bg-aqua/25 blur-3xl" />
             <div className="card overflow-hidden">
               <div className="relative aspect-[4/5]">
                 <Image
@@ -157,7 +157,7 @@ export default function LandingPage() {
                   onClick={() => setActiveImage(index)}
                   className={cn(
                     "relative h-20 w-24 flex-none overflow-hidden rounded-2xl border transition",
-                    activeImage === index ? "border-amber-400/80 shadow-glow" : "border-white/10 opacity-70"
+                    activeImage === index ? "border-accent/80 shadow-glow" : "border-line opacity-70"
                   )}
                   aria-label={`Show product image ${index + 1}`}
                 >
@@ -174,8 +174,8 @@ export default function LandingPage() {
           <div className="card overflow-hidden p-4 sm:p-6">
             <div className="mb-4 flex items-center justify-between">
               <div>
-                <div className="text-sm uppercase tracking-[0.18em] text-white/45">Product showcase</div>
-                <h3 className="mt-2 text-2xl font-bold text-white">Sliding product images</h3>
+                <div className="text-sm uppercase tracking-[0.18em] text-muted">Product showcase</div>
+                <h3 className="mt-2 text-2xl font-bold text-text">Sliding product images</h3>
               </div>
               <div className="pill">Tap an image to preview</div>
             </div>
@@ -190,8 +190,8 @@ export default function LandingPage() {
 
           <div className="card p-6 sm:p-8">
             <div className="pill mb-4 w-fit">{siteConfig.productName}</div>
-            <h2 className="font-[family-name:var(--font-heading)] text-3xl font-bold text-white">Simple, compact, and built for consistency.</h2>
-            <p className="mt-4 text-base leading-7 text-white/70">{siteConfig.description}</p>
+            <h2 className="font-[family-name:var(--font-heading)] text-3xl font-bold text-text">Simple, compact, and built for consistency.</h2>
+            <p className="mt-4 text-base leading-7 text-muted">{siteConfig.description}</p>
 
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
               <div className="rounded-2xl border border-white/8 bg-white/5 p-4">
@@ -204,8 +204,8 @@ export default function LandingPage() {
               </div>
             </div>
 
-            <div className="mt-6 rounded-3xl border border-amber-400/25 bg-amber-400/10 p-4">
-              <div className="text-sm font-semibold text-amber-200">Offer</div>
+            <div className="mt-6 rounded-3xl border border-coral/30 bg-coral/10 p-4">
+              <div className="text-sm font-semibold text-coral">Offer</div>
               <div className="mt-1 text-white/85">{getOfferText(pricing.quantity)}</div>
             </div>
 
@@ -276,9 +276,9 @@ export default function LandingPage() {
           <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
             {benefits.map((benefit) => (
               <div key={benefit.title} className="card p-6">
-                <CheckCircle2 className="text-amber-300" size={22} />
-                <h3 className="mt-4 text-xl font-bold text-white">{benefit.title}</h3>
-                <p className="mt-3 text-sm leading-7 text-white/68">{benefit.description}</p>
+                <CheckCircle2 className="text-teal" size={22} />
+                <h3 className="mt-4 text-xl font-bold text-text">{benefit.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-muted">{benefit.description}</p>
               </div>
             ))}
           </div>
@@ -300,15 +300,15 @@ export default function LandingPage() {
           <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
             {testimonials.map((testimonial) => (
               <div key={`${testimonial.name}-${testimonial.city}`} className="card p-6">
-                <div className="flex items-center gap-1 text-amber-300">
+                <div className="flex items-center gap-1 text-accent">
                   {Array.from({ length: 5 }).map((_, index) => (
                     <Star key={index} size={16} fill="currentColor" />
                   ))}
                 </div>
-                <p className="mt-4 text-base leading-7 text-white/80">“{testimonial.quote}”</p>
+                <p className="mt-4 text-base leading-7 text-muted">“{testimonial.quote}”</p>
                 <div className="mt-5 border-t border-white/8 pt-4">
-                  <div className="font-semibold text-white">{testimonial.name}</div>
-                  <div className="text-sm text-white/50">{testimonial.city}</div>
+                  <div className="font-semibold text-text">{testimonial.name}</div>
+                  <div className="text-sm text-muted">{testimonial.city}</div>
                 </div>
               </div>
             ))}
@@ -327,15 +327,15 @@ export default function LandingPage() {
           <div className="mx-auto mt-10 max-w-4xl space-y-4">
             {faqs.map((faq) => (
               <details key={faq.question} className="card group overflow-hidden">
-                <summary className="cursor-pointer list-none px-6 py-5 text-left text-lg font-semibold text-white marker:hidden">
+                <summary className="cursor-pointer list-none px-6 py-5 text-left text-lg font-semibold text-text marker:hidden">
                   <span className="flex items-center justify-between gap-4">
                     {faq.question}
-                    <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-white/60 group-open:bg-amber-400 group-open:text-brown-950">
+                    <span className="rounded-full border border-purple/20 bg-purple/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-purple group-open:bg-purple group-open:text-white">
                       Open
                     </span>
                   </span>
                 </summary>
-                <div className="px-6 pb-6 text-sm leading-7 text-white/70">{faq.answer}</div>
+                <div className="px-6 pb-6 text-sm leading-7 text-muted">{faq.answer}</div>
               </details>
             ))}
           </div>
@@ -345,14 +345,14 @@ export default function LandingPage() {
       <section className="section pb-24">
         <div className="container-shell">
           <div className="card relative overflow-hidden px-6 py-10 sm:px-10">
-            <div className="absolute inset-0 bg-gradient-to-r from-amber-400/10 via-transparent to-rose-500/10" />
+            <div className="absolute inset-0 bg-gradient-to-r from-accent/10 via-transparent to-purple/10" />
             <div className="relative grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
               <div>
                 <div className="pill mb-5 w-fit">Ready to start your routine?</div>
-                <h2 className="max-w-2xl font-[family-name:var(--font-heading)] text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                <h2 className="max-w-2xl font-[family-name:var(--font-heading)] text-3xl font-bold tracking-tight text-text sm:text-4xl">
                   Build strength today with a simple COD order.
                 </h2>
-                <p className="mt-4 max-w-2xl text-base leading-7 text-white/70">
+                <p className="mt-4 max-w-2xl text-base leading-7 text-muted">
                   Place your order now and our team will confirm the details quickly. You can pay on delivery, and we’ll keep the process fast and easy.
                 </p>
                 <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -363,7 +363,7 @@ export default function LandingPage() {
               <div className="grid gap-3">
                 {trustPoints.map((point) => (
                   <div key={point} className="flex items-center gap-3 rounded-2xl border border-white/8 bg-black/20 px-4 py-3 text-sm text-white/80">
-                    <CheckCircle2 className="text-amber-300" size={18} />
+                    <CheckCircle2 className="text-teal" size={18} />
                     {point}
                   </div>
                 ))}

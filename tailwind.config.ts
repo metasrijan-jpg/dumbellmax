@@ -11,15 +11,19 @@ const config: Config = {
         line: "var(--color-line)",
         accent: "var(--color-accent)",
         accent2: "var(--color-accent-2)",
+        aqua: "var(--color-aqua)",
+        purple: "var(--color-purple)",
+        coral: "var(--color-coral)",
+        teal: "var(--color-teal)",
         text: "var(--color-text)",
         muted: "var(--color-muted)"
       },
       boxShadow: {
-        glow: "0 0 0 1px rgba(245, 158, 11, 0.18), 0 20px 80px rgba(251, 146, 60, 0.2)"
+        glow: "0 0 0 1px rgba(255, 107, 0, 0.24), 0 20px 80px rgba(36, 85, 255, 0.2)"
       },
       backgroundImage: {
         "warm-radial":
-          "radial-gradient(circle at top left, rgba(245, 158, 11, 0.22), transparent 38%), radial-gradient(circle at top right, rgba(251, 113, 133, 0.12), transparent 32%), linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent)"
+          "radial-gradient(circle at top left, rgba(255, 107, 0, 0.22), transparent 38%), radial-gradient(circle at top right, rgba(36, 85, 255, 0.14), transparent 32%), linear-gradient(180deg, rgba(255, 255, 255, 0.72), transparent)"
       }
     }
   },
